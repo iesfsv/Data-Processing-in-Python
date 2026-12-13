@@ -85,7 +85,6 @@ Credit load 5 ECTS equivalent to 125+ hours of student work:
 
 #### Repository initialization and submission
 * **IMPORTANT**, read these instructions before starting your project repository.
-
 * Register your team at the [registration page](https://courses.luboshanus.cz/join/jem207-ws2026/project).
 * One person will register the whole team.
 * Registration opens December 14, 12:00.
