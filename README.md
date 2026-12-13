@@ -13,7 +13,7 @@ The course is taught by [Josef Kurka](mailto:josef.kurka@fsv.cuni.cz) (lectures)
 
 Final project **deadline**: January 29, 2027 before midnight. Late submissions will be awarded **0 points**.
 
-- **Submit link to your project github repository** via Google forms [link TBD]
+- **READ the instructions** on how to create and maintain the **project repository** below
 
 ## Information for the summer semester of 2025/2026
 
@@ -78,10 +78,24 @@ Credit load 5 ECTS equivalent to 125+ hours of student work:
 ### Final project (60%)
 
 * Students in teams by 2
-* Submit your proposal [TBD]()
+* Submit your proposal in the following [Google Form](https://docs.google.com/forms/d/1HmUWtO-kz5F6Lv9rgkp-Sv941x7wOOokEjIdbpona2M/edit#response=ACYDBNgxRG_k27QyL1K73mUTqE8bb1mSvahgR6ke9aaWJRUt1W0wZCwE5A6KlpJPJHYN7js)
 * Deadline for topic submission (week to consult): December 7, 2026
 * Deadline to attend the WiP consultation: January 15, 2027, [link here]
 * Deadline for completed project: January 29, 2027 
+
+#### Repository initialization and submission
+* **IMPORTANT**, read these instructions before starting your project repository.
+
+* Register your team at the [registration page](https://courses.luboshanus.cz/join/jem207-ws2026/project).
+* One person will register the whole team.
+* Registration opens December 14, 12:00.
+* At the registration page, enter the access code that you have received by e-mail and sign with your Github account.
+* Fill in Github usernames of all students in your group.
+* Use all GitHub usernames as the suffix: lowercase, separated by a hyphen, e.g. luboshanus-lukasvacha. The system adds JEM061-2026-project-. Enter your partner's username without @ or a URL.
+* Create the repository. Both members must accept their GitHub invitations. Your partner can sign in through the same registration page to see the shared project. No student-list selection or separate save is needed to join it.
+* Work and complete the project in the created repository.
+* Follow the instructions in the repository README. It is expected that the final README will overwrite the initial README and describe your project. Save the instructions before you overwrite the README.
+* Do not create duplicate projects, use “Use this template” manually, or rename the repository.
 
 #### Projects' Evaluation criteria
 
@@ -144,4 +158,5 @@ Credit load 5 ECTS equivalent to 125+ hours of student work:
   * One Medium problem
     * Must be from [Pandas set of problems](https://leetcode.com/problemset/pandas/)
 * HW 3 (3 pts):
-  * TBD
+  * Data processing mini-task
+  * Instructions sent by e-mail
