@@ -8,7 +8,7 @@ The course is taught by [Josef Kurka](mailto:josef.kurka@fsv.cuni.cz) (lectures)
 
 0) Matching document: [link](https://docs.google.com/spreadsheets/d/1i35pSZcNPoxzA7_RwpYkGdjvlNV8YXt2SdojpBzLV-w/edit?usp=sharing)
 1) Approval of project proposals - 14/12/2026
-2) Work-in-progress consultations - 01/2027
+2) Work-in-progress consultations [book your slots here](https://docs.google.com/spreadsheets/d/1Foo3BsY3xdmoMQzJAl-6oS_yPfhO3lsvml4lGM648xY/edit?gid=0#gid=0)- 01/2027 
 3) Project submissions - 29/1/2027
 
 Final project **deadline**: January 29, 2027 before midnight. Late submissions will be awarded **0 points**.
